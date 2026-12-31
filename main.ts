@@ -1,4 +1,4 @@
-// Entry audit for boost-x-daily-20261230-2000.
+// Audit gate for the boost-x-daily-20261230-2000 entry.
 //
 // Four quote posts on X are the entry. This program guards the
 // hand-in: it reads POSTS.json, checks the list, and copies the
